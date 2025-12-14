@@ -135,4 +135,5 @@ Hi, I'm Mahesh — a data science enthusiast focused on building practical machi
 - Experienced in creating clean, modular projects with clear workflows  
 - Passionate about developing recruiter-ready portfolios and working demos  
 - 📌 Email: mahesh0105.m@gmail.com
+
 - 📌 LinkedIn: www.linkedin.com/in/mahesh-m0105 
