@@ -102,4 +102,4 @@ explainability:
   shap_plot_max_display: 10
 
 serialization:
-  model_filename: "churn_trained_rf_model.pkl"
+  model_filename: "churn_trained_rf_model.pkl" # trained model
