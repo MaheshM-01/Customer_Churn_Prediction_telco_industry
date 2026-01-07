@@ -19,15 +19,15 @@ def main():
     cfg = load_config()
 
     # 2. Load processed data
-    df = load_processed_data(cfg)
-    print(f"[run_evaluate] Processed data shape: {df.shape}")
+    churn = load_processed_data(cfg)
+    print(f"[run_evaluate] Processed data shape: {churn.shape}")
 
     # 3. Split data into train/test
     target = cfg["data"]["target"]
-    X = df.drop(columns=[target])
+    X = churn.drop(columns=[target])
 
     # Map target 'No'/'Yes' to 0/1 for metrics
-    y_raw = df[target]
+    y_raw = churn[target]
     label_map = {"No": 0, "Yes": 1}
     y = y_raw.map(label_map)
     if y.isna().any():

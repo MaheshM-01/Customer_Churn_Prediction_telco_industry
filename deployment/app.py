@@ -27,9 +27,9 @@ def load_model(cfg):
     return load(model_path)
 
 
-def preprocess_for_inference(df: pd.DataFrame, cfg: dict) -> pd.DataFrame:
+def preprocess_for_inference(churn: pd.DataFrame, cfg: dict) -> pd.DataFrame:
 
-    return df
+    return churn
 
 
 st.set_page_config(

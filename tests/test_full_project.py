@@ -19,12 +19,12 @@ def test_full_pipeline():
     print("\n[TEST] Config loaded successfully")
 
     # 2. Load processed training data
-    df = load_processed_data(cfg)
-    assert not df.empty
-    print(f"[TEST] Processed data shape: {df.shape}")
+    churn = load_processed_data(cfg)
+    assert not churn.empty
+    print(f"[TEST] Processed data shape: {churn.shape}")
 
     # 3. Apply preprocessing and feature engineering on a  sample
-    df_sample = df.sample(3, random_state=42).drop(columns=[cfg["data"]["target"]])
+    df_sample = churn.sample(3, random_state=42).drop(columns=[cfg["data"]["target"]])
     df_proc = preprocess_and_engineer(df_sample, cfg)
     print(f"[TEST] After preprocessing: {df_proc.shape}")
 
